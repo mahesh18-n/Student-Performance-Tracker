@@ -135,7 +135,7 @@ The database tables are created automatically on the first run. The database fil
 ![Students List](screenshots/student%20list.png)
 
 ### Add Student
-![Add Student]("C:\Users\91959\Downloads\Student-Performance-Tracker-GitHub-Ready\Student-Performance-Tracker-GitHub-Ready\screenshots\add student.png")
+![Add Student](screenshots/Add Student.png).
 
 ### Subject Topper
 ![Subject Topper](screenshots/subject%20topper.png)
