@@ -129,19 +129,20 @@ The database tables are created automatically on the first run. The database fil
 ## Screenshots
 
 ### Home Dashboard
-![Home Dashboard](screenshots/home%20dashboard.png)
+![Home Dashboard]("C:\Users\91959\Downloads\Student-Performance-Tracker-GitHub-Ready\Student-Performance-Tracker-GitHub-Ready\screenshots\home dashboard.png")
 
 ### Students List
 ![Students List](screenshots/student%20list.png)
 
 ### Add Student
-![Add Student](screenshots/add%20student.png)
+![Add Student]("C:\Users\91959\Downloads\Student-Performance-Tracker-GitHub-Ready\Student-Performance-Tracker-GitHub-Ready\screenshots\add student.png")
 
 ### Subject Topper
 ![Subject Topper](screenshots/subject%20topper.png)
 
 ### Class Average
-![Class Average](screenshots/class%20average.png)
+![Class Average](<img width="1920" height="903" alt="class average" src="https://github.com/user-attachments/assets/ce2b13f0-b308-4592-8ffd-4f39ac09d0ea" />
+)
 
 ## Deployment Note
 
