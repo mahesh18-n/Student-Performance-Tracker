@@ -129,7 +129,7 @@ The database tables are created automatically on the first run. The database fil
 ## Screenshots
 
 ### Home Dashboard
-![Home Dashboard]("C:\Users\91959\Downloads\Student-Performance-Tracker-GitHub-Ready\Student-Performance-Tracker-GitHub-Ready\screenshots\home dashboard.png")
+![Home Dashboard](screenshots/home%20dashboard.webp)
 
 ### Students List
 ![Students List](screenshots/student%20list.png)
