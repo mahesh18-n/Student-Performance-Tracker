@@ -140,22 +140,3 @@ You may place screenshots in a `screenshots/` folder later and link them here.
 
 This project is structured to be beginner-friendly, readable, and suitable for academic submission, mini-projects, and deployment demonstrations.
 
-## Sample Screenshots
-
-### Home Dashboard
-![Home]("C:\Users\91959\OneDrive\Desktop\student_perforance_tracker\f7c4e224\Student-Performance-Tracker\screenshots\home dashboard.png")
-
-### Students List
-![Students]("C:\Users\91959\OneDrive\Desktop\student_perforance_tracker\f7c4e224\Student-Performance-Tracker\screenshots\student list.png")
-
-### Add Student
-![Add Student]("C:\Users\91959\OneDrive\Desktop\student_perforance_tracker\f7c4e224\Student-Performance-Tracker\screenshots\add student.png")
-
-### Student Details
-![Details]("C:\Users\91959\OneDrive\Desktop\student_perforance_tracker\f7c4e224\Student-Performance-Tracker\screenshots\student list.png")
-
-### Subject Topper
-![Topper]("C:\Users\91959\OneDrive\Desktop\student_perforance_tracker\f7c4e224\Student-Performance-Tracker\screenshots\suject topper.png")
-
-### Class Average
-![Average]("C:\Users\91959\OneDrive\Desktop\student_perforance_tracker\f7c4e224\Student-Performance-Tracker\screenshots\class average.png")
